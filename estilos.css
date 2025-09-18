@@ -1,0 +1,56 @@
+h1{
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 60px;
+    text-align: center;
+
+}
+
+h3{
+    color: black;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 30px;
+    text-align: center;
+}
+
+#container{
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: darkslategrey;
+    align-items: center;
+}
+
+#input_capital{
+    width: 80%;
+    height: 30px;
+    border-radius: 10px;
+    font-size: x-large;
+    padding-left: 15px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+#button_search{
+width: 70px;
+height: 50px;
+border-radius: 10px;
+margin-top: 15px;
+}
+
+#capital-infomation{
+    width:80% ;
+    height: 500px;
+    background-color: aliceblue;
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 10px;
+}
+
+
+#show-information{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 18px;
+    color: gray;
+}
